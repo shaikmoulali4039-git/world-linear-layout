@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Case Study 1: Hello World Variations — LinearLayout -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F5FF" android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:id="@+id/headerCard" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/chipText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:paddingLeft="14dp" android:paddingTop="6dp" android:paddingRight="14dp" android:paddingBottom="6dp"
+            android:text="LINEARLAYOUT · TAP GAME" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="Tap Game" android:textColor="#FFFFFF" android:textSize="34sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:text="How many taps in 10 seconds? The text changes as you climb!" android:textColor="#EDE9FE" android:textSize="15sp" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/contentCard" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:gravity="center_horizontal" android:orientation="vertical"
+        android:padding="24dp">
+        <TextView android:id="@+id/tapCount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="0" android:textColor="#141A2A" android:textSize="64sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tapStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:gravity="center" android:text="Tap the big button as many times as you can in 10 seconds!"
+            android:textColor="#475467" android:textSize="15sp" />
+        <ProgressBar android:id="@+id/tapProgress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="14dp" android:layout_marginTop="18dp"
+            android:max="50" android:progress="0" />
+        <Button android:id="@+id/tapPad" android:layout_width="match_parent" android:layout_height="58dp"
+            android:layout_marginTop="20dp" android:text="👆 TAP! TAP! TAP!" android:textAllCaps="false"
+            android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+        <Button android:id="@+id/tapReset" android:layout_width="match_parent" android:layout_height="58dp"
+            android:layout_marginTop="14dp" android:text="↺ Play Again" android:textAllCaps="false"
+            android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

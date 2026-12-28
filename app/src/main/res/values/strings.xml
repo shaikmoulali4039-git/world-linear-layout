@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">HelloWorld LinearLayout</string>
+    <string name="chip_text">CASE STUDY 1 · LINEARLAYOUT</string>
+    <string name="title_text">Hello World\nVariations</string>
+    <string name="subtitle_text">One greeting, three layout techniques. This app is built with LinearLayout.</string>
+    <string name="greeting_1">Hello World! 👋</string>
+    <string name="greeting_2">Hello, Vishal! 🌟</string>
+    <string name="greeting_3">Welcome to Android! 🤖</string>
+    <string name="greeting_4">Layouts are fun! 🎨</string>
+    <string name="greeting_5">You did it! 🚀</string>
+    <string name="concept_text">Vertical stacking with gravity and layout_weight</string>
+    <string name="point_1">orientation = vertical stacks views top to bottom</string>
+    <string name="point_2">layout_gravity centers each child</string>
+    <string name="point_3">layout_weight shares the extra space</string>
+    <string name="button_text">Change Text ✨</string>
+    <string name="counter_text">Taps: %1$d</string>
+    <string name="footer_text">Module 1 · Case Study 1 · LinearLayout</string>
+</resources>

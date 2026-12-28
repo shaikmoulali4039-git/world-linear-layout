@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Case Study 1: Hello World Variations — LinearLayout -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F5FF" android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:id="@+id/headerCard" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/chipText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:paddingLeft="14dp" android:paddingTop="6dp" android:paddingRight="14dp" android:paddingBottom="6dp"
+            android:text="LINEARLAYOUT · HELLO WORLD" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="Hello World" android:textColor="#FFFFFF" android:textSize="34sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:text="The classic first app — tap the button and watch the text change." android:textColor="#EDE9FE" android:textSize="15sp" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/contentCard" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:gravity="center_horizontal" android:orientation="vertical"
+        android:padding="24dp">
+        <TextView android:id="@+id/helloText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center" android:text="@string/greeting_1" android:textColor="#141A2A" android:textSize="32sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:gravity="center" android:text="@string/concept_text" android:textColor="#475467" android:textSize="15sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="@string/point_1" android:textColor="#344054" android:textSize="14sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:text="@string/point_2" android:textColor="#344054" android:textSize="14sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:text="@string/point_3" android:textColor="#344054" android:textSize="14sp" />
+        <Button android:id="@+id/changeButton" android:layout_width="match_parent" android:layout_height="58dp"
+            android:layout_marginTop="22dp" android:text="Change Text ✨" android:textAllCaps="false"
+            android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+        <TextView android:id="@+id/counterText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="Taps: 0" android:textColor="#667085" android:textSize="14sp" />
+    </LinearLayout>
+</LinearLayout>
